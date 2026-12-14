@@ -274,7 +274,7 @@ export const changeStatusService=async(
     };
   }
 
-  await db.query(
+  const [result]=await db.query(
     `update leads
     set lead_status=?
     where lead_id=?`,
