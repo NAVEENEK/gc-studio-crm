@@ -8,4 +8,12 @@ class ApiEndpoints {
   static const String getLatestNote="/notes/latest";
   static const String createFollowUp="/follow/create";
   static const String createNotes="/notes/create";
+  static const String createCampaign="/campaigns/create";
+  static const String viewCampaigns="/campaigns/view";
+  static const String getCampaignById="/campaigns/info";
+  static const String changeCampaignStatus="/campaigns/status";
+  static const String changeCampaignEndDate="/campaigns/end-date";
+  static const String campaignLeads="/campaigns/leads";
+  static const String campaignStats="/campaigns/stats";
 }
+

@@ -1,0 +1,852 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R] /Count 7 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R /F4 20 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 7844 >>
+stream
+q 0.090 0.160 0.280 rg 46.00 652.89 503.28 135.00 re f Q
+q 0.130 0.430 0.850 rg 46.00 652.89 6.00 135.00 re f Q
+q 0.180 0.280 0.440 rg 68.00 757.89 175.00 18.00 re f Q
+BT /F2 8.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 76.00 762.39 Tm (ENTERPRISE CRM ARCHITECTURE) Tj ET
+BT /F2 22.00 Tf 1.000 1.000 1.000 rg 1 0 0 1 68.00 723.89 Tm (GC STUDIO CRM) Tj ET
+BT /F1 11.00 Tf 0.800 0.860 0.940 rg 1 0 0 1 68.00 703.89 Tm (Complete Technical Architecture, Current Progress & System Roadmap) Tj ET
+q 0.250 0.350 0.500 RG 0.75 w 68.00 683.89 m 527.28 683.89 l S Q
+BT /F2 8.50 Tf 0.650 0.750 0.880 rg 1 0 0 1 68.00 669.89 Tm (Version: ) Tj ET
+BT /F1 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 114.40 669.89 Tm (1.0-RC) Tj ET
+BT /F2 8.50 Tf 0.650 0.750 0.880 rg 1 0 0 1 165.20 669.89 Tm (Status: ) Tj ET
+BT /F1 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 206.40 669.89 Tm (In Development) Tj ET
+BT /F2 8.50 Tf 0.650 0.750 0.880 rg 1 0 0 1 295.60 669.89 Tm (Date: ) Tj ET
+BT /F1 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 326.40 669.89 Tm (November 2026) Tj ET
+BT /F2 8.50 Tf 0.650 0.750 0.880 rg 1 0 0 1 410.80 669.89 Tm (Engine: ) Tj ET
+BT /F1 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 452.00 669.89 Tm (Node.js / Express / MySQL / Flutter) Tj ET
+q 0.960 0.970 0.980 rg 46.00 596.89 503.28 24.00 re f Q
+q 0.130 0.430 0.850 rg 46.00 596.89 4.00 24.00 re f Q
+BT /F2 13.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 58.00 603.89 Tm (1. Executive Summary & Product Architecture) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 575.39 Tm (GC Studio CRM is an enterprise-grade customer relationship management platform engineered) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 562.28 Tm (specifically for digital marketing agencies, growth studios, and their client organizations. The) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 549.17 Tm (software addresses the universal operational divide between agency media buying and client sales) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 536.06 Tm (operations by centralizing multi-channel ad attribution, sales pipeline stages, daily follow-ups, and) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 522.95 Tm (lead governance within a unified multi-tenant architecture.) Tj ET
+q 0.940 0.970 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 455.34 503.28 56.00 re B Q
+q 0.130 0.430 0.850 rg 46.00 455.34 4.00 56.00 re f Q
+BT /F2 9.00 Tf 0.130 0.430 0.850 rg 1 0 0 1 60.00 497.34 Tm (OPERATIONAL PHILOSOPHY) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 60.00 483.34 Tm (The Core Objective: Enable marketing agencies to launch and track performance campaigns across multiple) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 60.00 471.34 Tm (business clients while giving each client's internal sales team dedicated tools to respond instantly to) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 60.00 459.34 Tm (leads, log call activities, schedule follow-ups, and attribute revenue directly back to campaigns.) Tj ET
+BT /F2 11.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 46.00 427.34 Tm (Dual-Portal Architecture) Tj ET
+q 0.860 0.890 0.920 RG 0.75 w 46.00 424.34 m 549.28 424.34 l S Q
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 405.84 Tm (The application operates on a strict dual-portal operational model:) Tj ET
+q 0.130 0.430 0.850 rg 50.00 386.23 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 385.23 Tm (Agency Portal \(Master Administration\): ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 262.40 385.23 Tm (Used by Agency Admins and Account Managers to onboard new) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 372.99 Tm (businesses, configure client accounts, spin up marketing) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 360.75 Tm (campaigns across platforms \(Meta Ads, Google, TikTok\), inspect) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 348.51 Tm (global lead pipelines, and monitor agency-wide conversion) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 336.27 Tm (benchmarks.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 322.03 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 321.03 Tm (Client Portal \(Sales & Operational Execution\): ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 304.00 321.03 Tm (Used by Client Managers and Sales Representatives) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 308.79 Tm (\(Employees\). Sales managers assign incoming campaign) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 296.55 Tm (leads to available reps. Representatives work their) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 284.31 Tm (daily queue, log notes, schedule follow-ups, and) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 272.07 Tm (transition lead stages from New through Won/Lost.) Tj ET
+q 0.960 0.970 0.980 rg 46.00 229.83 503.28 24.00 re f Q
+q 0.130 0.430 0.850 rg 46.00 229.83 4.00 24.00 re f Q
+BT /F2 13.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 58.00 236.83 Tm (2. System Architecture & Technology Stack) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 208.33 Tm (The CRM uses an asynchronous REST API backend connected to a relational MySQL cluster, paired with a) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 195.22 Tm (compiled, reactive Flutter client targeting Web, Desktop, and Mobile environments.) Tj ET
+q 0.090 0.160 0.280 rg 46.00 163.61 503.28 20.00 re f Q
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 52.00 169.11 Tm (Layer) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 136.71 169.11 Tm (Technology) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 231.39 169.11 Tm (Role & Key Packages) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 355.96 169.11 Tm (Architectural Responsibility) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 134.61 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 152.61 Tm (Backend Runtime) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 136.71 152.61 Tm (Node.js \(v24.x\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 152.61 Tm (ES Modules, Express.js) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 142.11 Tm (\(v5.x\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 152.61 Tm (REST API controllers, business logic,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 142.11 Tm (transaction handling.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 105.61 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 123.61 Tm (Database) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 136.71 123.61 Tm (MySQL 8.0 Engine) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 123.61 Tm (mysql2/promise connection) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 113.11 Tm (pool) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 123.61 Tm (ACID transactions, foreign key cascades,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 113.11 Tm (relational schemas.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 76.61 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 94.61 Tm (Security & Auth) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 136.71 94.61 Tm (JWT + Bcrypt) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 94.61 Tm (jsonwebtoken, bcrypt \(10) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 84.11 Tm (rounds\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 94.61 Tm (Dual user authentication, stateless 7-day) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 84.11 Tm (tokens, salted hashes.) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 44.00 m 549.28 44.00 l S
+Q
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 32.00 Tm (GC Studio CRM  *  Multi-Tenant Agency & Client Portal  *  V1.0 Roadmap) Tj ET
+BT /F2 7.5 Tf 0.090 0.160 0.280 rg 1 0 0 1 489.28 32.00 Tm (Page 1 of 7) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R /F4 20 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 13163 >>
+stream
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 758.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 776.89 Tm (Frontend UI) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 136.71 776.89 Tm (Flutter SDK \(v3.8+\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 776.89 Tm (Material 3, Google Fonts) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 776.89 Tm (Cross-platform client interface with) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 766.39 Tm (desktop-ready sidebars.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 729.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 747.89 Tm (State Layer) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 136.71 747.89 Tm (Provider \(v6.1.x\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 747.89 Tm (ChangeNotifier,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 737.39 Tm (MultiProvider) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 747.89 Tm (Decoupled state management, reactive view) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 737.39 Tm (updates.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 700.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 718.89 Tm (Network Layer) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 136.71 718.89 Tm (Dio Client) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 136.71 708.39 Tm (\(v5.10.x\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 718.89 Tm (AuthInterceptor,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 708.39 Tm (ApiException) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 718.89 Tm (Automated Bearer token injection,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 708.39 Tm (centralized error handling.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 671.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 689.89 Tm (Routing) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 136.71 689.89 Tm (GoRouter \(v17.3.x\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 689.89 Tm (ShellRoute, declarative) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 679.39 Tm (paths) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 689.89 Tm (Authenticated route guards, nested sidebar) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 679.39 Tm (shells, deep linking.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 642.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 660.89 Tm (Visuals / Charts) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 136.71 660.89 Tm (fl_chart \(v1.2.x\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 231.39 660.89 Tm (Custom PieChart / Donut) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 660.89 Tm (Live pipeline distribution, sales status) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 355.96 650.39 Tm (charts.) Tj ET
+q 0.960 0.970 0.980 rg 46.00 596.89 503.28 24.00 re f Q
+q 0.130 0.430 0.850 rg 46.00 596.89 4.00 24.00 re f Q
+BT /F2 13.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 58.00 603.89 Tm (3. Database Schema & Data Dictionary) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 575.39 Tm (The relational data model consists of 8 normalized tables maintaining strict referential integrity.) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 562.28 Tm (All foreign keys enforce cascade or strict restrict rules to prevent orphan records.) Tj ET
+q 0.090 0.160 0.280 rg 46.00 530.67 503.28 20.00 re f Q
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 52.00 536.17 Tm (Table Name) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 131.73 536.17 Tm (Primary Key) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 196.51 536.17 Tm (Foreign Keys) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 291.18 536.17 Tm (Key Fields & Enums) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 435.69 536.17 Tm (Operational Scope) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 491.17 503.28 39.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 519.67 Tm (agency_users) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 131.73 519.67 Tm (user_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 519.67 Tm (None) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 519.67 Tm (user_name, email \(UK\),) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 509.17 Tm (passwords, role \(admin/manager\),) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 498.67 Tm (status) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 519.67 Tm (Agency staff managing) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 509.17 Tm (multiple clients.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 451.67 503.28 39.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 480.17 Tm (clients) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 131.73 480.17 Tm (client_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 480.17 Tm (None) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 480.17 Tm (client_name, business_type,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 469.67 Tm (email \(UK\), phone, status) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 459.17 Tm (\(active/inactive/suspended\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 480.17 Tm (Subscribed client) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 469.67 Tm (businesses.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 412.17 503.28 39.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 440.67 Tm (employees) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 131.73 440.67 Tm (employee_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 440.67 Tm (client_id ->) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 430.17 Tm (clients) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 440.67 Tm (employee_name, email \(UK\), role) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 430.17 Tm (\(manager/employee\),) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 419.67 Tm (is_primary_contact) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 440.67 Tm (Sales managers and reps) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 430.17 Tm (belonging to a client.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 383.17 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 401.17 Tm (campaign) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 131.73 401.17 Tm (campaign_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 401.17 Tm (client_id ->) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 390.67 Tm (clients) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 401.17 Tm (campaign_name, campaign_type,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 390.67 Tm (platform, budget, dates, status) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 401.17 Tm (Ad campaigns launched for) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 390.67 Tm (a specific client.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 343.67 503.28 39.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 372.17 Tm (leads) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 131.73 372.17 Tm (lead_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 372.17 Tm (client_id,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 361.67 Tm (campaign_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 372.17 Tm (lead_name, phone, email,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 361.67 Tm (lead_status \(8 states\),) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 351.17 Tm (interested_service) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 372.17 Tm (Prospects captured from) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 361.67 Tm (campaigns or manually.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 314.67 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 332.67 Tm (lead_assign) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 131.73 332.67 Tm (assign_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 332.67 Tm (lead_id,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 322.17 Tm (employee_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 332.67 Tm (assign_at, unassign_at \(NULL =) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 322.17 Tm (active assignment\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 332.67 Tm (Historical and current) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 322.17 Tm (lead assignments to reps.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 285.67 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 303.67 Tm (lead_notes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 131.73 303.67 Tm (note_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 303.67 Tm (lead_id,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 293.17 Tm (employee_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 303.67 Tm (note \(text\), created_at) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 303.67 Tm (Chronological call logs) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 293.17 Tm (and updates by reps.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 235.67 503.28 50.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 274.67 Tm (follow_up) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 131.73 274.67 Tm (follow_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 274.67 Tm (lead_id,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 196.51 264.17 Tm (employee_id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 274.67 Tm (follow_up_date,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 264.17 Tm (follow_up_status) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 253.67 Tm (\(pending/completed/cancelled\),) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 291.18 243.17 Tm (task) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 274.67 Tm (Scheduled reminders and) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 435.69 264.17 Tm (tasks for sales reps.) Tj ET
+BT /F2 11.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 46.00 207.67 Tm (Lead Lifecycle Status Funnel) Tj ET
+q 0.860 0.890 0.920 RG 0.75 w 46.00 204.67 m 549.28 204.67 l S Q
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 186.17 Tm (Leads move through 8 distinct workflow stages from capture to closure:) Tj ET
+q 0.130 0.430 0.850 rg 50.00 166.56 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 165.56 Tm (1. new: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 101.20 165.56 Tm (Freshly ingested lead awaiting manager review and staff assignment.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 151.32 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 150.32 Tm (2. assigned: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 127.20 150.32 Tm (Assigned to an active sales representative via lead_assign record.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 136.08 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 135.08 Tm (3. contacted: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 132.40 135.08 Tm (First outreach initiated via phone, WhatsApp, or email.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 120.84 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 119.84 Tm (4. qualified: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 132.40 119.84 Tm (Prospect verified to have genuine intent and adequate budget.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 105.60 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 104.60 Tm (5. proposal_sent: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 153.20 104.60 Tm (Formal quote, pitch deck, or service contract delivered.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 90.36 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 89.36 Tm (6. negotiation: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 142.80 89.36 Tm (Active price, timeline, or scope discussions in progress.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 75.12 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 74.12 Tm (7. won: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 101.20 74.12 Tm (Deal closed successfully; converted to paying revenue.) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 799.89 m 549.28 799.89 l S
+Q
+BT /F2 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 803.89 Tm (GC STUDIO CRM  --  SYSTEM ARCHITECTURE & TECHNICAL SPECIFICATION) Tj ET
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 469.28 803.89 Tm (CONFIDENTIAL) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 44.00 m 549.28 44.00 l S
+Q
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 32.00 Tm (GC Studio CRM  *  Multi-Tenant Agency & Client Portal  *  V1.0 Roadmap) Tj ET
+BT /F2 7.5 Tf 0.090 0.160 0.280 rg 1 0 0 1 489.28 32.00 Tm (Page 2 of 7) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R /F4 20 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 832 >>
+stream
+q 0.130 0.430 0.850 rg 50.00 779.89 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 778.89 Tm (8. lost: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 106.40 778.89 Tm (Disqualified, competitor chosen, or unresponsive \(reasons logged in notes\).) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 799.89 m 549.28 799.89 l S
+Q
+BT /F2 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 803.89 Tm (GC STUDIO CRM  --  SYSTEM ARCHITECTURE & TECHNICAL SPECIFICATION) Tj ET
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 469.28 803.89 Tm (CONFIDENTIAL) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 44.00 m 549.28 44.00 l S
+Q
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 32.00 Tm (GC Studio CRM  *  Multi-Tenant Agency & Client Portal  *  V1.0 Roadmap) Tj ET
+BT /F2 7.5 Tf 0.090 0.160 0.280 rg 1 0 0 1 489.28 32.00 Tm (Page 3 of 7) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R /F4 20 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 11213 >>
+stream
+q 0.960 0.970 0.980 rg 46.00 751.89 503.28 24.00 re f Q
+q 0.130 0.430 0.850 rg 46.00 751.89 4.00 24.00 re f Q
+BT /F2 13.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 58.00 758.89 Tm (4. Current Progress & Completed Modules) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 730.39 Tm (A detailed audit of the current codebase reveals robust backend foundations with approximately 65%) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 717.28 Tm (of backend services and 45% of frontend client views fully realized.) Tj ET
+BT /F2 11.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 46.00 687.67 Tm (4.1 Backend Implementation Matrix) Tj ET
+q 0.860 0.890 0.920 RG 0.75 w 46.00 684.67 m 549.28 684.67 l S Q
+q 0.090 0.160 0.280 rg 46.00 655.67 503.28 20.00 re f Q
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 52.00 661.17 Tm (Module) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 126.74 661.17 Tm (HTTP Methods & Routes) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 266.27 661.17 Tm (Security & Guards) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 370.91 661.17 Tm (Completed Capabilities) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 616.17 503.28 39.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 644.67 Tm (Authentication) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 644.67 Tm (POST /auth/employee/login
+POST) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 634.17 Tm (/auth/agency/login) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 266.27 644.67 Tm (Public routes,
+Bcrypt) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 266.27 634.17 Tm (password compare) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 644.67 Tm (Validates active status in DB, signs) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 634.17 Tm (7-day JWT with role, clientId, and) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 623.67 Tm (employeeId/userId.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 555.67 503.28 60.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 605.17 Tm (Clients) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 605.17 Tm (POST /clients/create
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 594.67 Tm (/clients/update/:id
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 584.17 Tm (/clients/status/:id
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 573.67 Tm (/clients/info/:id
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 563.17 Tm (/clients/view) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 266.27 605.17 Tm (verifyToken,
+allowRole\('admin',) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 266.27 594.67 Tm ('manager'\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 605.17 Tm (Atomic transaction creates client +) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 594.67 Tm (initial manager with auto-generated) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 584.17 Tm (temporary password; status toggling; lead) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 573.67 Tm (listings.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 453.17 503.28 102.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 544.67 Tm (Campaigns) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 544.67 Tm (POST /campaigns/create
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 534.17 Tm (/campaigns/status/:id
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 523.67 Tm (/campaigns/end-date/:id
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 513.17 Tm (/campaigns/update/:id
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 502.67 Tm (/campaigns/view
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 492.17 Tm (/campaigns/info/:id
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 481.67 Tm (/campaigns/leads/:id
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 471.17 Tm (/campaigns/stats
+DELETE) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 460.67 Tm (/campaigns/delete/:id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 266.27 544.67 Tm (verifyToken,
+allowRole\('admin',) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 266.27 534.17 Tm ('manager'\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 544.67 Tm (Full lifecycle management; client) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 534.17 Tm (scoping; lead performance breakdown \(won,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 523.67 Tm (lost, new, in-progress leads\); deletion) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 513.17 Tm (guards when leads exist.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 371.67 503.28 81.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 442.17 Tm (Leads) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 442.17 Tm (POST /leads/create
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 431.67 Tm (/leads/viewLeads
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 421.17 Tm (/leads/info/:id
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 410.67 Tm (/leads/status/:id
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 400.17 Tm (/leads/update/:id
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 389.67 Tm (/leads/assign/:id
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 379.17 Tm (/leads/count) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 266.27 442.17 Tm (verifyToken,
+allowRole\('manager',) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 266.27 431.67 Tm ('employee'\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 442.17 Tm (Role-scoped lead fetching \(managers see) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 431.67 Tm (all client leads; reps see assigned) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 421.17 Tm (leads\); search & status filtering;) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 410.67 Tm (assignment history tracking; status) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 400.17 Tm (distribution.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 311.17 503.28 60.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 360.67 Tm (Follow-ups) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 360.67 Tm (POST) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 350.17 Tm (/follow/create/:leadId
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 339.67 Tm (/follow/status/:followId
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 329.17 Tm (/follow/update/:followId
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 318.67 Tm (/follow/view) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 266.27 360.67 Tm (verifyToken,
+allowRole\('employee'\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 360.67 Tm (Enforces assignment verification; daily) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 350.17 Tm (task scheduling; status transitions) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 339.67 Tm (\(pending, completed, cancelled\); filters) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 329.17 Tm (for today, upcoming, and overdue.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 261.17 503.28 50.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 300.17 Tm (Notes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 300.17 Tm (POST /notes/create/:leadId
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 289.67 Tm (/notes/view/:leadId
+GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 279.17 Tm (/notes/latest/:leadId
+PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 126.74 268.67 Tm (/notes/update/:noteId) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 266.27 300.17 Tm (verifyToken,
+allowRole\('employee'\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 300.17 Tm (Rep assignment check; chronological note) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 289.67 Tm (logging; latest note extraction for quick) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 370.91 279.17 Tm (dashboard cards; note updates.) Tj ET
+BT /F2 11.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 46.00 233.17 Tm (4.2 Frontend Implementation Status) Tj ET
+q 0.860 0.890 0.920 RG 0.75 w 46.00 230.17 m 549.28 230.17 l S Q
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 211.67 Tm (The Flutter client application features a robust core infrastructure with partial feature coverage:) Tj ET
+q 0.130 0.430 0.850 rg 50.00 192.06 4.00 4.00 re f Q
+BT /F2 8.50 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 191.56 Tm (Network & Interceptors: ) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 184.40 191.56 Tm (DioClient configured with AuthInterceptor that extracts JWT from StorageService) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 180.00 Tm (and handles 401 token expiry gracefully.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 165.94 4.00 4.00 re f Q
+BT /F2 8.50 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 165.44 Tm (Storage Service: ) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 148.00 165.44 Tm (SharedPreferences wrapper persisting tokens, user roles, user names, employee IDs, client) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 153.88 Tm (IDs, and user types.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 139.82 4.00 4.00 re f Q
+BT /F2 8.50 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 139.32 Tm (Client Shell & Navigation: ) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 200.00 139.32 Tm (Responsive ClientShell with animated collapsible sidebar, user profile icon,) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 127.76 Tm (and route highlighting using GoRouter.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 113.70 4.00 4.00 re f Q
+BT /F2 8.50 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 113.20 Tm (Authentication UI: ) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 158.40 113.20 Tm (Login screen with validation, dual role login dispatch, and splash screen auto-routing) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 101.64 Tm (based on saved credentials.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 87.58 4.00 4.00 re f Q
+BT /F2 8.50 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 87.08 Tm (Client Dashboard Screen: ) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 189.60 87.08 Tm (Interactive lead status donut chart using fl_chart, today's urgent follow-ups) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 75.52 Tm (card, and quick-action navigation tiles.) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 799.89 m 549.28 799.89 l S
+Q
+BT /F2 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 803.89 Tm (GC STUDIO CRM  --  SYSTEM ARCHITECTURE & TECHNICAL SPECIFICATION) Tj ET
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 469.28 803.89 Tm (CONFIDENTIAL) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 44.00 m 549.28 44.00 l S
+Q
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 32.00 Tm (GC Studio CRM  *  Multi-Tenant Agency & Client Portal  *  V1.0 Roadmap) Tj ET
+BT /F2 7.5 Tf 0.090 0.160 0.280 rg 1 0 0 1 489.28 32.00 Tm (Page 4 of 7) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R /F4 20 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 7315 >>
+stream
+q 0.130 0.430 0.850 rg 50.00 779.89 4.00 4.00 re f Q
+BT /F2 8.50 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 779.39 Tm (Leads Management Views: ) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 184.40 779.39 Tm (SearchSection with keyword debouncing, status dropdowns, leads list tiles, and) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 767.83 Tm (rich LeadInfo view with primary details.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 753.77 4.00 4.00 re f Q
+BT /F2 8.50 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 753.27 Tm (Follow-ups & Notes Views: ) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 194.80 753.27 Tm (Upcoming and today follow-up views, Add Follow-up dialog with date picker,) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 741.71 Tm (NotesCard widget, and AddNote form.) Tj ET
+q 0.960 0.970 0.980 rg 46.00 699.65 503.28 24.00 re f Q
+q 0.130 0.430 0.850 rg 46.00 699.65 4.00 24.00 re f Q
+BT /F2 13.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 58.00 706.65 Tm (5. Role-Based Access Control \(RBAC\) Matrix) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 678.15 Tm (The platform enforces multi-layered authorization both at the API middleware level and in frontend) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 665.04 Tm (UI component rendering:) Tj ET
+q 0.090 0.160 0.280 rg 46.00 633.43 503.28 20.00 re f Q
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 52.00 638.93 Tm (Permission / Action) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 216.44 638.93 Tm (Agency Admin) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 301.15 638.93 Tm (Agency Mgr) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 385.86 638.93 Tm (Client Mgr) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 470.57 638.93 Tm (Sales Rep) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 614.93 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 622.43 Tm (Access Agency Portal Dashboard) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 216.44 622.43 Tm (Full) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 301.15 622.43 Tm (Full) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 385.86 622.43 Tm (No Access) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 470.57 622.43 Tm (No Access) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 596.43 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 603.93 Tm (Create & Onboard New Clients) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 216.44 603.93 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 301.15 603.93 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 385.86 603.93 Tm (No) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 470.57 603.93 Tm (No) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 577.93 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 585.43 Tm (Suspend / Reactivate Client Business) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 216.44 585.43 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 301.15 585.43 Tm (No) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 385.86 585.43 Tm (No) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 470.57 585.43 Tm (No) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 559.43 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 566.93 Tm (Create & Edit Ad Campaigns) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 216.44 566.93 Tm (All Clients) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 301.15 566.93 Tm (All Clients) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 385.86 566.93 Tm (Own Client Only) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 470.57 566.93 Tm (View Only) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 540.93 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 548.43 Tm (View Leads List) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 216.44 548.43 Tm (All Clients) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 301.15 548.43 Tm (All Clients) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 385.86 548.43 Tm (Own Client All) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 470.57 548.43 Tm (Assigned Only) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 511.93 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 529.93 Tm (Assign Leads to Sales) Tj ET
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 519.43 Tm (Representatives) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 216.44 529.93 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 301.15 529.93 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 385.86 529.93 Tm (Yes \(Own Staff\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 470.57 529.93 Tm (No) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 493.43 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 500.93 Tm (Update Lead Status \(e.g. Won/Lost\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 216.44 500.93 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 301.15 500.93 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 385.86 500.93 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 470.57 500.93 Tm (Assigned Only) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 474.93 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 482.43 Tm (Create Follow-up Reminders) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 216.44 482.43 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 301.15 482.43 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 385.86 482.43 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 470.57 482.43 Tm (Assigned Only) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 456.43 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 463.93 Tm (Log Activity Notes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 216.44 463.93 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 301.15 463.93 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 385.86 463.93 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 470.57 463.93 Tm (Assigned Only) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 427.43 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 445.43 Tm (Manage Client Sales Staff) Tj ET
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 434.93 Tm (\(Add/Remove\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 216.44 445.43 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 301.15 445.43 Tm (Yes) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 385.86 445.43 Tm (Yes \(Own Staff\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 470.57 445.43 Tm (No) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 799.89 m 549.28 799.89 l S
+Q
+BT /F2 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 803.89 Tm (GC STUDIO CRM  --  SYSTEM ARCHITECTURE & TECHNICAL SPECIFICATION) Tj ET
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 469.28 803.89 Tm (CONFIDENTIAL) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 44.00 m 549.28 44.00 l S
+Q
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 32.00 Tm (GC Studio CRM  *  Multi-Tenant Agency & Client Portal  *  V1.0 Roadmap) Tj ET
+BT /F2 7.5 Tf 0.090 0.160 0.280 rg 1 0 0 1 489.28 32.00 Tm (Page 5 of 7) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R /F4 20 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 8566 >>
+stream
+q 0.960 0.970 0.980 rg 46.00 751.89 503.28 24.00 re f Q
+q 0.130 0.430 0.850 rg 46.00 751.89 4.00 24.00 re f Q
+BT /F2 13.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 58.00 758.89 Tm (6. Remaining Parts & Development Roadmap) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 730.39 Tm (To bring the CRM from its current state to a complete, production-ready enterprise release, the) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 717.28 Tm (remaining development work is organized into three sequential phases:) Tj ET
+BT /F2 11.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 46.00 687.67 Tm (Phase 1: Complete Client Portal \(Target: Immediate Sprint\)) Tj ET
+q 0.860 0.890 0.920 RG 0.75 w 46.00 684.67 m 549.28 684.67 l S Q
+q 0.130 0.430 0.850 rg 50.00 667.67 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 666.67 Tm (Campaigns UI Screen: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 168.80 666.67 Tm (Replace placeholder in frontend/lib/features/campaigns/campaign.dart. Implement) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 654.43 Tm (CampaignService and CampaignProvider connected to backend /campaigns/view. Build) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 642.19 Tm (visual campaign cards displaying platform badges, spend, duration, and conversion) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 629.95 Tm (counters. Add 'Create Campaign' modal dialog for managers.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 615.71 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 614.71 Tm (Lead Creation & Assignment UI: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 220.80 614.71 Tm (Wire the submit button in add_leads.dart to LeadProvider.createLead.) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 602.47 Tm (Add status transition dropdown in lead_info.dart. Add Employee) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 590.23 Tm (Assignment modal dialog for managers calling PATCH) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 577.99 Tm (/leads/assign/:leadId.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 563.75 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 562.75 Tm (Follow-up Status Actions: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 194.80 562.75 Tm (Add quick-completion and cancellation action buttons directly inside) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 550.51 Tm (my_followup.dart calling PATCH /follow/status/:followId.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 536.27 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 535.27 Tm (Team & Employee Management: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 205.20 535.27 Tm (Build the empty frontend/lib/features/employees/ directory. Add client) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 523.03 Tm (employee listing, 'Add Sales Rep' modal, and activation/deactivation) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 510.79 Tm (controls.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 496.55 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 495.55 Tm (Profile & Settings Implementation: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.60 495.55 Tm (Replace placeholders in profile.dart and settings.dart with user) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 483.31 Tm (details, business configuration, change password form, and clean) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 471.07 Tm (logout logic.) Tj ET
+BT /F2 11.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 46.00 446.83 Tm (Phase 2: Agency Portal Development \(Target: Next Sprint\)) Tj ET
+q 0.860 0.890 0.920 RG 0.75 w 46.00 443.83 m 549.28 443.83 l S Q
+q 0.130 0.430 0.850 rg 50.00 426.83 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 425.83 Tm (Agency Navigation Shell: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 189.60 425.83 Tm (Build an AgencyShell with navigation to Global Dashboard, Client Accounts) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 413.59 Tm (Directory, Cross-Client Campaigns, and Agency Staff.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 399.35 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 398.35 Tm (Agency Analytics Dashboard: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 205.20 398.35 Tm (Replace placeholder in agency_dashboard.dart with aggregate KPIs: Total) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 386.11 Tm (Active Clients, Active Ad Campaigns, Global Leads Processed, Agency Ad) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 373.87 Tm (Spend, and Overall Won Conversion Rate.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 359.63 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 358.63 Tm (Client Onboarding UI: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 174.00 358.63 Tm (Full client directory view with search/filter by business type and status.) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 346.39 Tm (Include multi-step modal to create client business profile and provision manager) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 334.15 Tm (account.) Tj ET
+BT /F2 11.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 46.00 309.91 Tm (Phase 3: Integrations & Lead Automation \(Target: Production Release\)) Tj ET
+q 0.860 0.890 0.920 RG 0.75 w 46.00 306.91 m 549.28 306.91 l S Q
+q 0.130 0.430 0.850 rg 50.00 289.91 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 288.91 Tm (Meta Ads Webhook Integration: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 215.60 288.91 Tm (Flesh out placeholder metaLeadService in) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 276.67 Tm (backend/modules/leads/lead.service.js. Add GET /leads/webhook/meta for) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 264.43 Tm (Facebook verification and POST /leads/webhook/meta to ingest leads in) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 252.19 Tm (real-time from Meta Lead Ads.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 237.95 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 236.95 Tm (Automated Notifications: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 189.60 236.95 Tm (Implement in-app alerts and email/WhatsApp reminders for sales reps when) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 224.71 Tm (follow-up deadlines approach or new leads are assigned.) Tj ET
+q 0.130 0.430 0.850 rg 50.00 210.47 4.00 4.00 re f Q
+BT /F2 9.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 62.00 209.47 Tm (Data Export & Reporting: ) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 189.60 209.47 Tm (Export pipeline data to CSV/Excel and generate monthly PDF performance) Tj ET
+BT /F1 9.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 62.00 197.23 Tm (reports for clients.) Tj ET
+q 0.960 0.970 0.980 rg 46.00 154.99 503.28 24.00 re f Q
+q 0.130 0.430 0.850 rg 46.00 154.99 4.00 24.00 re f Q
+BT /F2 13.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 58.00 161.99 Tm (7. Developer Quick Reference & API Catalog) Tj ET
+BT /F1 9.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 46.00 133.49 Tm (Complete catalog of mounted endpoints across all active modules:) Tj ET
+q 0.090 0.160 0.280 rg 46.00 101.88 503.28 20.00 re f Q
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 52.00 107.38 Tm (Endpoint) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 191.52 107.38 Tm (Method) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 241.35 107.38 Tm (Auth Required) Tj ET
+BT /F2 8.50 Tf 1.000 1.000 1.000 rg 1 0 0 1 350.98 107.38 Tm (Description) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 72.88 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 90.88 Tm (/auth/employee/login) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 90.88 Tm (POST) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 90.88 Tm (No) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 90.88 Tm (Authenticates client managers and sales) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 80.38 Tm (representatives.) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 799.89 m 549.28 799.89 l S
+Q
+BT /F2 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 803.89 Tm (GC STUDIO CRM  --  SYSTEM ARCHITECTURE & TECHNICAL SPECIFICATION) Tj ET
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 469.28 803.89 Tm (CONFIDENTIAL) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 44.00 m 549.28 44.00 l S
+Q
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 32.00 Tm (GC Studio CRM  *  Multi-Tenant Agency & Client Portal  *  V1.0 Roadmap) Tj ET
+BT /F2 7.5 Tf 0.090 0.160 0.280 rg 1 0 0 1 489.28 32.00 Tm (Page 6 of 7) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 17 0 R /F2 18 0 R /F3 19 0 R /F4 20 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 12830 >>
+stream
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 758.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 776.89 Tm (/auth/agency/login) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 776.89 Tm (POST) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 776.89 Tm (No) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 776.89 Tm (Authenticates agency administrators and) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 766.39 Tm (managers.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 729.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 747.89 Tm (/clients/create) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 747.89 Tm (POST) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 747.89 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 737.39 Tm (\(admin/manager\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 747.89 Tm (Onboards client business + provisions initial) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 737.39 Tm (manager.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 700.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 718.89 Tm (/clients/view) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 718.89 Tm (GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 718.89 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 718.89 Tm (Lists all clients with business type and) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 708.39 Tm (status.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 682.39 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 689.89 Tm (/clients/info/:clientId) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 689.89 Tm (GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 689.89 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 689.89 Tm (Fetches detailed client company profile.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 653.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 671.39 Tm (/clients/status/:clientId) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 671.39 Tm (PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 671.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 660.89 Tm (\(admin/manager\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 671.39 Tm (Toggles client status: active, inactive,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 660.89 Tm (suspended.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 624.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 642.39 Tm (/campaigns/create) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 642.39 Tm (POST) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 642.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 631.89 Tm (\(admin/manager\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 642.39 Tm (Creates ad campaign with budget, platform,) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 631.89 Tm (and date bounds.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 595.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 613.39 Tm (/campaigns/view) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 613.39 Tm (GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 613.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 613.39 Tm (Lists campaigns with lead counts and filter) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 602.89 Tm (options.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 566.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 584.39 Tm (/campaigns/info/:id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 584.39 Tm (GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 584.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 584.39 Tm (Campaign details with breakdown of) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 573.89 Tm (won/lost/new leads.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 537.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 555.39 Tm (/campaigns/status/:id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 555.39 Tm (PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 555.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 544.89 Tm (\(admin/manager\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 555.39 Tm (Sets campaign status to active or inactive.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 508.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 526.39 Tm (/campaigns/end-date/:id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 526.39 Tm (PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 526.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 515.89 Tm (\(admin/manager\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 526.39 Tm (Extends or adjusts campaign end date.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 479.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 497.39 Tm (/campaigns/delete/:id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 497.39 Tm (DELETE) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 497.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 486.89 Tm (\(admin/manager\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 497.39 Tm (Safely deletes campaign if zero leads are) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 486.89 Tm (attached.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 450.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 468.39 Tm (/leads/create) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 468.39 Tm (POST) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 468.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 468.39 Tm (Manually adds lead prospect to a client) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 457.89 Tm (campaign.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 421.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 439.39 Tm (/leads/viewLeads) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 439.39 Tm (GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 439.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 439.39 Tm (Returns role-filtered leads list with search) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 428.89 Tm (and status.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 392.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 410.39 Tm (/leads/info/:leadId) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 410.39 Tm (GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 410.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 410.39 Tm (Returns complete lead profile with assign) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 399.89 Tm (history.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 373.89 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 381.39 Tm (/leads/status/:leadId) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 381.39 Tm (PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 381.39 Tm (verifyToken \(employee\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 381.39 Tm (Updates lead funnel status \(new -> won/lost\).) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 344.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 362.89 Tm (/leads/assign/:leadId) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 362.89 Tm (PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 362.89 Tm (verifyToken \(manager\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 362.89 Tm (Assigns or reassigns lead to sales) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 352.39 Tm (representative.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 315.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 333.89 Tm (/leads/count) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 333.89 Tm (GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 333.89 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 333.89 Tm (Returns count breakdown by status for donut) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 323.39 Tm (chart.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 286.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 304.89 Tm (/follow/create/:leadId) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 304.89 Tm (POST) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 304.89 Tm (verifyToken \(employee\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 304.89 Tm (Schedules follow-up reminder for assigned) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 294.39 Tm (rep.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 257.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 275.89 Tm (/follow/view) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 275.89 Tm (GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 275.89 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 275.89 Tm (Fetches follow-ups filtered by date) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 265.39 Tm (\(today/upcoming/all\).) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 228.89 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 246.89 Tm (/follow/status/:id) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 246.89 Tm (PATCH) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 246.89 Tm (verifyToken \(employee\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 246.89 Tm (Marks follow-up as pending, completed, or) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 236.39 Tm (cancelled.) Tj ET
+q 0.970 0.980 0.990 rg 0.860 0.890 0.920 RG 0.50 w 46.00 210.39 503.28 18.50 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 217.89 Tm (/notes/create/:leadId) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 217.89 Tm (POST) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 217.89 Tm (verifyToken \(employee\)) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 217.89 Tm (Logs activity note on assigned lead prospect.) Tj ET
+q 1.000 1.000 1.000 rg 0.860 0.890 0.920 RG 0.50 w 46.00 181.39 503.28 29.00 re B Q
+BT /F2 8.00 Tf 0.090 0.160 0.280 rg 1 0 0 1 52.00 199.39 Tm (/notes/view/:leadId) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 191.52 199.39 Tm (GET) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 241.35 199.39 Tm (verifyToken) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 199.39 Tm (Fetches chronological notes timeline for a) Tj ET
+BT /F1 8.00 Tf 0.120 0.150 0.180 rg 1 0 0 1 350.98 188.89 Tm (lead.) Tj ET
+q 0.930 0.980 0.950 rg 0.860 0.890 0.920 RG 0.50 w 46.00 115.39 503.28 56.00 re B Q
+q 0.080 0.640 0.360 rg 46.00 115.39 4.00 56.00 re f Q
+BT /F2 9.00 Tf 0.080 0.640 0.360 rg 1 0 0 1 60.00 157.39 Tm (DEVELOPER QUICKSTART) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 60.00 143.39 Tm (Local Development Startup:
+1. Backend: cd backend && npm run dev \(Runs Express on port 3000 with) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 60.00 131.39 Tm (nodemon\)
+2. Frontend: cd frontend && flutter run -d chrome \(Runs Flutter Web with hot reload\)
+3. Database:) Tj ET
+BT /F1 8.50 Tf 0.120 0.150 0.180 rg 1 0 0 1 60.00 119.39 Tm (Import database/gc_studio.sql into local MySQL server listening on port 3306.) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 799.89 m 549.28 799.89 l S
+Q
+BT /F2 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 803.89 Tm (GC STUDIO CRM  --  SYSTEM ARCHITECTURE & TECHNICAL SPECIFICATION) Tj ET
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 469.28 803.89 Tm (CONFIDENTIAL) Tj ET
+q
+0.860 0.890 0.920 RG 0.5 w
+46.00 44.00 m 549.28 44.00 l S
+Q
+BT /F1 7.5 Tf 0.450 0.520 0.600 rg 1 0 0 1 46.00 32.00 Tm (GC Studio CRM  *  Multi-Tenant Agency & Client Portal  *  V1.0 Roadmap) Tj ET
+BT /F2 7.5 Tf 0.090 0.160 0.280 rg 1 0 0 1 489.28 32.00 Tm (Page 7 of 7) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+18 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+19 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+20 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000160 00000 n 
+0000000326 00000 n 
+0000008222 00000 n 
+0000008388 00000 n 
+0000021604 00000 n 
+0000021770 00000 n 
+0000022653 00000 n 
+0000022820 00000 n 
+0000034087 00000 n 
+0000034255 00000 n 
+0000041623 00000 n 
+0000041791 00000 n 
+0000050410 00000 n 
+0000050578 00000 n 
+0000063462 00000 n 
+0000063533 00000 n 
+0000063609 00000 n 
+0000063688 00000 n 
+trailer
+<< /Size 21 /Root 1 0 R >>
+startxref
+63757
+%%EOF
