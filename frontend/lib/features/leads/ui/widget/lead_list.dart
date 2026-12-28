@@ -68,8 +68,8 @@ class LeadList extends StatelessWidget {
                       rowBuilder: (lead) {
                         return [
                           lead.leadName,
-                          lead.phoneNumber!,
-                          lead.campaignName!,
+                          lead.phoneNumber ?? "Not provided",
+                          lead.campaignName ?? "No campaign",
                           DateFormat("dd/MM/yyyy").format(lead.addedOn),
                           StatusIndicator(status: lead.status),
                         ];

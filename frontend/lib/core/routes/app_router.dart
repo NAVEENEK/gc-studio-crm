@@ -1,4 +1,4 @@
-import 'package:frontend/features/campaigns/campaign.dart';
+import 'package:frontend/features/campaigns/ui/campaign.dart';
 import 'package:frontend/features/client_shell/client_shell.dart';
 import 'package:frontend/features/dashboard/ui/client_dashboard.dart';
 import 'package:frontend/features/followups/ui/add_follow_ups.dart';

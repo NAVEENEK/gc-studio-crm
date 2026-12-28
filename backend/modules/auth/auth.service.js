@@ -59,7 +59,8 @@ export const employeeLoginService=async(
       employeeId:employee.employee_id,
       clientId:employee.client_id,
       name:employee.employee_name,
-      role:employee.employee_role
+      role:employee.employee_role,
+       userType:"employee"
     }
   };
 };
@@ -107,7 +108,8 @@ export const agencyLoginService=async(
   const token=jwt.sign(
     {
       userId:user.user_id,
-      role:user.user_role
+      role:user.user_role,
+      userType:"agency"
     },
     process.env.JWT_SECRET,
     {

@@ -21,7 +21,6 @@ app.use("/follow",followRoutes);
 app.use("/clients",clientRoutes);
 
 app.use("/campaigns",campaignRoutes);
-app.use("/campaign",campaignRoutes);
 
 app.listen(process.env.PORT,()=>{
   console.log("server runing");

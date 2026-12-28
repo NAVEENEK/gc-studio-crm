@@ -14,6 +14,6 @@ class ApiEndpoints {
   static const String changeCampaignStatus="/campaigns/status";
   static const String changeCampaignEndDate="/campaigns/end-date";
   static const String campaignLeads="/campaigns/leads";
-  static const String campaignStats="/campaigns/stats";
+  static const String leadCounts="/campaigns/count";
 }
 

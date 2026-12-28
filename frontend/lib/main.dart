@@ -5,6 +5,9 @@ import 'package:frontend/core/routes/app_router.dart';
 import 'package:frontend/core/storage/storage_service.dart';
 import 'package:frontend/features/auth/provider/auth_provider.dart';
 import 'package:frontend/features/auth/service/auth_service.dart';
+import 'package:frontend/features/campaigns/provider/campaign_provider.dart';
+import 'package:frontend/features/campaigns/provider/lead_generated_provider.dart';
+import 'package:frontend/features/campaigns/services/campaign_service.dart';
 import 'package:frontend/features/followups/providers/follow_up_provider.dart';
 import 'package:frontend/features/followups/services/follow_up_service.dart';
 import 'package:frontend/features/leads/provider/lead_info_provider.dart';
@@ -45,29 +48,41 @@ void main() {
           ),
         ),
         Provider<FollowUpService>(
-          create: (context)=>FollowUpService(context.read<ApiService>()),
+          create: (context) => FollowUpService(context.read<ApiService>()),
         ),
-        ChangeNotifierProvider<FollowUpProvider>(create: (context)=>FollowUpProvider(
-          context.read<FollowUpService>(),
-        )),
+        ChangeNotifierProvider<FollowUpProvider>(
+          create: (context) =>
+              FollowUpProvider(context.read<FollowUpService>()),
+        ),
         Provider<LeadService>(
-          create:(context)=>
-          LeadService(context.read<ApiService>()) ,
-          ),
-          ChangeNotifierProvider<LeadProvider>(
-            create: (context)=>LeadProvider(context.read<LeadService>())
-          ),
-          ChangeNotifierProvider<LeadStatusProvider>(
-            create: (context)=>LeadStatusProvider(context.read<LeadService>())
-            ),
-            ChangeNotifierProvider<LeadInfoProvider>(
-              create: (context)=>LeadInfoProvider(context.read<LeadService>())
-              ),
-              Provider<NoteService>(
-                create: (context) => 
-                NoteService(context.read<ApiService>()),
-              ),
-              ChangeNotifierProvider<NoteProvider>(create: (context)=>NoteProvider(context.read<NoteService>()))
+          create: (context) => LeadService(context.read<ApiService>()),
+        ),
+        ChangeNotifierProvider<LeadProvider>(
+          create: (context) => LeadProvider(context.read<LeadService>()),
+        ),
+        ChangeNotifierProvider<LeadStatusProvider>(
+          create: (context) => LeadStatusProvider(context.read<LeadService>()),
+        ),
+        ChangeNotifierProvider<LeadInfoProvider>(
+          create: (context) => LeadInfoProvider(context.read<LeadService>()),
+        ),
+        Provider<NoteService>(
+          create: (context) => NoteService(context.read<ApiService>()),
+        ),
+        ChangeNotifierProvider<NoteProvider>(
+          create: (context) => NoteProvider(context.read<NoteService>()),
+        ),
+        Provider<CampaignService>(
+          create: (context) => CampaignService(context.read<ApiService>()),
+        ),
+        ChangeNotifierProvider<CampaignProvider>(
+          create: (context) =>
+              CampaignProvider(context.read<CampaignService>()),
+        ),
+        ChangeNotifierProvider<LeadGeneratedProvider>(
+          create: (context) =>
+              LeadGeneratedProvider(context.read<CampaignService>()),
+        ),
       ],
       child: const MyApp(),
     ),
