@@ -1,10 +1,10 @@
-import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'package:frontend/core/theme/status_colors.dart';
 import 'package:frontend/features/leads/provider/lead_status_provider.dart';
+import 'package:frontend/shared/widgets/charts/app_pie_chart.dart';
+import 'package:frontend/shared/widgets/charts/chart_data.dart';
 import 'package:frontend/shared/widgets/empty_state.dart';
 import 'package:frontend/shared/widgets/error_state.dart';
-import 'package:frontend/shared/widgets/status_indicator.dart';
 import 'package:provider/provider.dart';
 
 class LeadStatusChart extends StatelessWidget {
@@ -52,63 +52,15 @@ class LeadStatusChart extends StatelessWidget {
               }
 
               // Main content
-              return Expanded(
-                child: Row(
-                  children: [
-                    // Pie Chart
-                    Expanded(
-                      child: PieChart(
-                        PieChartData(
-                          sections: provider.leadStatus.map((status) {
-                            return PieChartSectionData(
-                              value: status.count.toDouble(),
-                              color: StatusColors.getColor(
-                                status.status,
-                              ),
-                              title: status.count.toString(),
-                              radius: 60,
-                              titleStyle: const TextStyle(
-                                fontSize: 14,
-                                fontWeight: FontWeight.bold,
-                                color: Colors.white,
-                              ),
-                            );
-                          }).toList(),
-                          centerSpaceRadius: 45,
-                          sectionsSpace: 2,
-                        ),
-                      ),
-                    ),
+              final chartData=provider.leadStatus.map((status){
+                return ChartData(
+                  label: status.status, 
+                  count: status.count, 
+                  color: StatusColors.getColor(status.status)
+                  );
+              }).toList();
 
-                    const SizedBox(width: 20),
-
-                    // Status List
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: provider.leadStatus.map((status) {
-                          return Padding(
-                            padding: const EdgeInsets.symmetric(vertical: 16),
-                            child: Row(
-                              children: [
-                                StatusIndicator(status: status.status),
-                                const SizedBox(width: 8),
-
-                                Text(
-                                  status.count.toString(),
-                                  style: const TextStyle(
-                                    fontWeight: FontWeight.bold,
-                                  ),
-                                ),
-                              ],
-                            ),
-                          );
-                        }).toList(),
-                      ),
-                    ),
-                  ],
-                ),
-              );
+              return Expanded(child: AppPieChart(data: chartData));
             },
           ),
         ],

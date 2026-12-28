@@ -136,7 +136,7 @@ export const viewCampaignListService = async (clientId, userType) => {
     from campaign as c 
     inner join clients as cl
     on c.client_id=cl.client_id
-    where cl.client_status='active'
+    where c.campaign_status='active'
     `;
 
     if (clientId) {
@@ -155,7 +155,7 @@ export const viewCampaignListService = async (clientId, userType) => {
     success: true,
     statusCode: 200,
     message: "Campaign fetched successfully",
-    data: rows,
+    data: result,
   };
 };
 
@@ -192,5 +192,33 @@ export const viewCampaignLeadsService = async (campaignId) => {
     data:result,
   };
 };
+
+export const leadGeneratedService=async(
+  clientId
+)=>{
+  console.log("Client ID received:", clientId);
+  
+  const [result]=await db.query(
+    `select 
+    c.campaign_id,
+    c.campaign_name,
+    count(l.lead_id) as lead_count
+    from campaign c
+    left join leads l 
+    on c.campaign_id=l.campaign_id
+    where c.client_id=?
+    group by c.campaign_id,c.campaign_name
+    order by lead_count desc`,
+    [clientId]
+  );
+
+  return{
+    success:true,
+    statusCode:200,
+    result:result
+  }
+}
+
+
 
 

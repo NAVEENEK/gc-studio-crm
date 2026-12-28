@@ -1,4 +1,4 @@
-import { campaignDetailsService, changeEndDateService, changeStatusService, createCampaignService, updateCampaignService, viewCampaignLeadsService } from "./campaign.service";
+import { campaignDetailsService, changeEndDateService, changeStatusService, createCampaignService, leadGeneratedService, updateCampaignService, viewCampaignLeadsService,viewCampaignListService } from "./campaign.service.js";
 
 export const createCampaign = async (req, res) => {
   try {
@@ -11,7 +11,7 @@ export const createCampaign = async (req, res) => {
       endDate,
       descriptions,
     } = req.body;
-    const { clientId } = req.user;
+    const { clientId } = req.params;
 
     const result = await createCampaignService({
       clientId,
@@ -38,7 +38,17 @@ export const changeStatus = async (req, res) => {
   try {
     const { campaignId } = req.params;
     const { status } = req.body;
-    const [result] = await changeStatusService(campaignId, status);
+
+    const validStatuses = ["active", "inactive"];
+
+    if (!validStatuses.includes(status)) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid campaign status. Allowed values: active, inactive"
+      });
+    }
+    
+    const result = await changeStatusService(campaignId, status);
     return res.status(result.statusCode).json(result);
   } catch (error) {
     console.error("Change Status controller error:", error);
@@ -54,7 +64,7 @@ export const changeEndDate=async(req,res)=>{
    try {
     const { campaignId } = req.params;
     const { endDate } = req.body;
-    const [result] = await changeEndDateService(campaignId, endDate);
+    const result = await changeEndDateService(campaignId, endDate);
     return res.status(result.statusCode).json(result);
   } catch (error) {
     console.error("Change end date controller error:", error);
@@ -83,9 +93,8 @@ export const updateCampaign=async (req,res)=>{
 
 export const viewCampaignList=async (req,res)=>{
    try {
-    const { clientId } = req.params;
-    const { userType } = req.user;
-    const [result] = await viewCampaignListService(clientId, userType);
+    const { userType,clientId } = req.user;
+    const result = await viewCampaignListService(clientId, userType);
     return res.status(result.statusCode).json(result);
   } catch (error) {
     console.error("view campaign list controller error:", error);
@@ -100,7 +109,7 @@ export const viewCampaignList=async (req,res)=>{
 export const campaignDetails=async(req,res)=>{
    try {
     const { campaignId } = req.params;
-    const [result] = await campaignDetailsService(campaignId);
+    const result = await campaignDetailsService(campaignId);
     return res.status(result.statusCode).json(result);
   } catch (error) {
     console.error("Campaign details controller error:", error);
@@ -115,7 +124,7 @@ export const campaignDetails=async(req,res)=>{
 export const viewCampaignLeads=async (req,res)=>{
    try {
     const { campaignId } = req.params;
-    const [result] = await viewCampaignLeadsService(campaignId);
+    const result = await viewCampaignLeadsService(campaignId);
     return res.status(result.statusCode).json(result);
   } catch (error) {
     console.error("View campaign leads controller error:", error);
@@ -123,6 +132,21 @@ export const viewCampaignLeads=async (req,res)=>{
     return res.status(500).json({
       success: false,
       message: "Internal server error",
+    });
+  }
+};
+
+export const leadGenerated=async(req,res)=>{
+  try{
+    const {clientId}=req.user;
+    const result=await leadGeneratedService(clientId);
+    return res.status(result.statusCode).json(result);
+  }catch(error){
+    console.error("lead generated count controller error:",error);
+
+    return res.status(500).json({
+      success:false,
+      message:"Internal server error"
     });
   }
 };

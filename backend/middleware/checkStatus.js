@@ -3,6 +3,8 @@ import db from "../config/db.js";
 const checkStatus=async (req,res,next)=>{
   try{
     const {employeeId,userId,userType}=req.user;
+    console.log("REQ.USER:", req.user);
+console.log("USER TYPE:", userType);
     let query;
     let params;
     
